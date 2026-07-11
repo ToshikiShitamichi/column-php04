@@ -10,8 +10,6 @@ $pdo = new PDO($dbn, $user, $pwd);
 $username = $_POST['username'] ?? '';
 $password = $_POST['password'] ?? '';
 
-// 【注意】このファイルはわざと危険な書き方にしてあります。記事に沿って直していきます。
-
 $sql = "SELECT * FROM users_table WHERE username = '$username' AND password = '$password' AND deleted_at IS NULL";
 $stmt = $pdo->prepare($sql);
 // $stmt->bindValue(':username', $username, PDO::PARAM_STR);
